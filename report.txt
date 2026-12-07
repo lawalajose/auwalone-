@@ -1,0 +1,51 @@
+RawShipment Report
+──────────────────────────────────────────────────────────────────────
+Generated                2026-08-22T14:49:20Z
+Input                    shipmenttest.csv
+
+SUMMARY
+──────────────────────────────────────────────────────────────────────
+Total rows               1
+Valid shipments          1
+Invalid rows             0
+Validation rate          100.0%
+
+ON-TIME PERFORMANCE
+──────────────────────────────────────────────────────────────────────
+On-time shipments        1
+Late shipments           0
+On-time rate             100.0%
+Average delivery days    6.0
+
+DELIVERY PERFORMANCE BY REGION
+──────────────────────────────────────────────────────────────────────
+Region             Shipments    On-time %    Avg Delivery
+──────────────────────────────────────────────────────────────────────
+South                     0        0.0%          0.0 days
+Central                   1      100.0%          6.0 days
+North                     0        0.0%          0.0 days
+East                      0        0.0%          0.0 days
+West                      0        0.0%          0.0 days
+──────────────────────────────────────────────────────────────────────
+Overall                   1       20.0%          1.2 days
+
+DATA QUALITY
+──────────────────────────────────────────────────────────────────────
+Invalid ShipmentIDs            0
+Invalid Regions                0
+Invalid Dates                  0
+Invalid Status                 0
+Invalid Carrier                0
+
+
+STATUS
+──────────────────────────────────────────────────────────────────────
+✓ Report generated successfully
+⚠ 0 rows excluded from shipment statistics
+
+
+
+
+SHIPMENT VALIDATION ERROR REPORT
+======================================================================
+No validation errors found.

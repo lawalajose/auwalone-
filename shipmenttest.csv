@@ -1,0 +1,2 @@
+Shipment_ID,Origin_Region,Destination_Region,Shipment_Date,Expected_Delivery_Date,Actual_Delivery_Date,Shipment_Status,Carrier
+SHP00001,East,Central,2026-04-02,2026-04-09,2026-04-08,Delivered,UPS
