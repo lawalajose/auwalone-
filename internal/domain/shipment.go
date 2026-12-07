@@ -12,3 +12,18 @@ type Shipment struct {
 	ShipmentStatus       string
 	Carrier              string
 }
+
+type Shipmentt struct {
+	ID                   string
+	CustomerID           string
+	TrackingNumber       string
+	Carrier              string
+	Origin               string
+	Destination          string
+	ShipmentDate         time.Time
+	ExpectedDeliveryDate time.Time
+	ActualDeliveryDate   *time.Time
+	Status               string
+	CreatedAt            time.Time
+	UpdatedAt            time.Time
+}
